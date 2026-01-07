@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 
 // Change this to your deployed backend URL when you deploy (e.g. https://your-backend.onrender.com)
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "https://bheema-infotech-machine-test.onrender.com/";
 
 function App() {
   const [courses, setCourses] = useState([]);
